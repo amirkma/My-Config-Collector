@@ -4,9 +4,33 @@ allow-lan: true
 mode: rule
 log-level: silent
 proxies:
-- name: 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+- name: GetXConfig-1
+  type: vless
+  server: 207.210.125.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-4
+  type: vless
+  server: ww.fervian.ir
+  port: 443
+  uuid: 0dfd64b9-3592-40dd-a73a-194a5686cdc2
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-6
+  type: vless
+  server: 95.177.109.34
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 'آلمان 🇩🇪 | @GetXConfig | #17707-8'
   type: vmess
-  server: 38.107.226.17
+  server: 64.204.147.215
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -14,933 +38,117 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: GetXConfig-4
-  type: vless
-  server: port.zorfel.ir
-  port: 2028
-  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
-  udp: true
-  tls: false
-  skip-cert-verify: true
 - name: GetXConfig-10
   type: vless
-  server: xray2.rocket-x0net.com
-  port: 37225
-  uuid: 322aed00-af0a-4598-aa7b-eb856dbb80f3
+  server: 5.160.252.205
+  port: 443
+  uuid: fa255740-81b3-4ee3-9a05-40c57f202d08
   udp: true
   tls: false
   skip-cert-verify: true
-- name: GetXConfig-13
+- name: GetXConfig-12
   type: vless
-  server: 94.74.111.192
-  port: 443
-  uuid: 1235431b-b6b8-4add-bff4-a6d71bcc4d71
+  server: 76.9.109.79
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: false
   skip-cert-verify: true
 - name: GetXConfig-15
   type: vless
-  server: 194.77.69.132
-  port: 443
-  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  server: iran5.iraniannimdown.ir
+  port: 3207
+  uuid: 9d37e20f-5e2c-43ea-ad87-113f01a69af9
   udp: true
   tls: false
   skip-cert-verify: true
 - name: GetXConfig-17
   type: vless
-  server: 79.127.141.110
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: tr.parsclad.ir
+  port: 40924
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
   udp: true
   tls: false
   skip-cert-verify: true
 - name: GetXConfig-19
+  type: vless
+  server: 144.31.179.95
+  port: 2053
+  uuid: f6e23e26-fc9d-47b5-824c-fc04c05dd8e3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-21
+  type: vless
+  server: 178.214.109.30
+  port: 443
+  uuid: 546ad1da-b30c-4345-9362-90560cda2839
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-23
+  type: vless
+  server: 130.78.25.122
+  port: 443
+  uuid: a49614e8-458f-4569-b78f-84b57b1ccfa1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-25
+  type: vless
+  server: 82.24.145.46
+  port: 443
+  uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: GetXConfig-27
+  type: vless
+  server: cloudp.myderevna.site
+  port: 443
+  uuid: 5584c95b-847f-4bc9-a4ec-d45bce39242f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 'آلمان 🇩🇪 | @GetXConfig | #17719-30'
+  type: vmess
+  server: 64.204.147.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'سوئد 🇸🇪 | @GetXConfig | #17720-32'
+  type: vmess
+  server: 62.93.166.180
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 'آلمان 🇩🇪 | @GetXConfig | #17721-34'
+  type: vmess
+  server: 64.204.147.177
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: GetXConfig-36
   type: trojan
-  server: 104.18.43.174
+  server: knz9lvezu0ds.mooiieenn.workers.dev
   port: 443
-  password: xhl549341
+  password: 50414e45-4c5f-5a45-5553-0bc3065943fb
   udp: true
   tls: true
   skip-cert-verify: true
-- name: GetXConfig-20
-  type: vless
-  server: 82.152.192.30
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: GetXConfig-22
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: GetXConfig-24
-  type: vless
-  server: 159.112.235.52
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: GetXConfig-26
-  type: vless
-  server: ee22.tcpdoor.net
-  port: 443
-  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: GetXConfig-28
-  type: vless
-  server: 64.204.147.70
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: GetXConfig-30
-  type: vless
-  server: 178.208.178.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-43
-  type: vless
-  server: 47.77.239.41
-  port: 443
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-44
-  type: vless
-  server: 187.55.160.179
-  port: 443
-  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-45
-  type: vless
-  server: 140.225.209.173
-  port: 2083
-  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-46
-  type: vless
-  server: 144.31.174.7
-  port: 2083
-  uuid: 07366ea6-4e9c-4ed9-a897-e0854ad69151
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-57
-  type: vless
-  server: 13.140.56.100
-  port: 14430
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-58
-  type: vless
-  server: lay-prairie-corporation-lines.trycloudflare.com
-  port: 443
-  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-69
-  type: vless
-  server: 47.251.108.158
-  port: 443
-  uuid: 975fc322-6e38-434b-a53c-d39fed49b9a9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-70
-  type: vless
-  server: 150.95.109.109
-  port: 2086
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-71
-  type: vless
-  server: 179.254.166.7
-  port: 443
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-72
-  type: vless
-  server: 138.124.86.230
-  port: 48115
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰-83
-  type: vmess
-  server: 87.83.171.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-84
-  type: vmess
-  server: 79.127.141.120
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-85
-  type: vmess
-  server: 151.247.78.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-96
-  type: vmess
-  server: 64.204.147.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-97
-  type: vmess
-  server: 87.82.61.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-98
-  type: vmess
-  server: 172.99.189.60
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-99
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-100
-  type: vmess
-  server: 217.79.119.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇵🇹 Join+Telegram:@Farah_VPN 🇵🇹-101
-  type: vmess
-  server: 185.222.203.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-112
-  type: vmess
-  server: 38.121.43.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-113
-  type: vmess
-  server: 167.88.62.9
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-114
-  type: vmess
-  server: 167.88.62.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-115
-  type: vmess
-  server: 38.107.226.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
-  type: vmess
-  server: 38.68.135.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-117
-  type: vmess
-  server: 154.47.19.45
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-128
-  type: vmess
-  server: 38.121.43.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-129
-  type: vmess
-  server: 216.152.149.160
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-130
-  type: vmess
-  server: 139.64.165.6
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-131
-  type: vmess
-  server: 38.22.17.112
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-132
-  type: vmess
-  server: 207.210.125.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-133
-  type: vmess
-  server: 185.204.92.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-134
-  type: vmess
-  server: 151.245.168.3
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-135
-  type: vmess
-  server: 178.93.212.71
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-136
-  type: vmess
-  server: 178.93.212.150
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-137
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-147
-  type: vmess
-  server: 178.93.212.161
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-148
-  type: vmess
-  server: 178.93.212.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-149
-  type: vmess
-  server: 212.60.154.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
-  type: vmess
-  server: 207.210.125.33
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-151
-  type: vless
-  server: 104.21.84.217
-  port: 443
-  uuid: 14288ba3-e8e7-4287-bd29-992eb1c40958
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-162
-  type: vmess
-  server: 178.83.114.62
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-163
-  type: vmess
-  server: 178.83.114.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-164
-  type: vmess
-  server: 163.8.44.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-165
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27120
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-175
-  type: vmess
-  server: 141.164.34.105
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼-176
-  type: vmess
-  server: 136.176.200.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-177
-  type: vmess
-  server: 79.127.141.120
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-178
-  type: vmess
-  server: 151.247.78.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-179
-  type: vmess
-  server: 64.204.147.96
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-180
-  type: vmess
-  server: 87.82.61.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-181
-  type: vless
-  server: static.237.152.62.46.clients.your-server.de
-  port: 8009
-  uuid: d5d738da-85e7-5ed0-fad0-491488c77ccf
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-182
-  type: vless
-  server: 179.254.166.3
-  port: 443
-  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-193
-  type: vmess
-  server: 172.99.189.60
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-194
-  type: vmess
-  server: 82.47.148.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-195
-  type: vmess
-  server: 217.79.119.67
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
-  type: vmess
-  server: 38.121.43.39
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
-  type: vmess
-  server: 167.88.62.9
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-198
-  type: vmess
-  server: 167.88.62.68
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-199
-  type: vmess
-  server: 38.107.226.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-200
-  type: vmess
-  server: 38.68.135.46
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-201
-  type: vmess
-  server: 38.121.43.125
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-202
-  type: vmess
-  server: 216.152.149.160
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-213
-  type: vmess
-  server: 38.22.17.112
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-214
-  type: vmess
-  server: 207.210.125.24
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-215
-  type: vmess
-  server: 185.204.92.17
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇳🇵 Join+Telegram:@Farah_VPN 🇳🇵-216
-  type: vmess
-  server: 147.136.86.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇵🇱 Join+Telegram:@Farah_VPN 🇵🇱-217
-  type: vmess
-  server: 178.95.224.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇵🇭 Join+Telegram:@Farah_VPN 🇵🇭-218
-  type: vmess
-  server: 217.119.143.10
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇱🇻 Join+Telegram:@Farah_VPN 🇱🇻-219
-  type: vmess
-  server: 87.82.206.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-220
-  type: vless
-  server: 104.16.148.244
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-221
-  type: vless
-  server: 152.69.226.63
-  port: 25555
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-222
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-232
-  type: vmess
-  server: 149.22.91.238
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-233
-  type: vmess
-  server: 161.123.241.15
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-234
-  type: vmess
-  server: 178.93.212.152
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-235
-  type: vmess
-  server: 23.157.40.85
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇧🇬 Join+Telegram:@Farah_VPN 🇧🇬-236
-  type: vmess
-  server: 82.22.99.6
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-237
-  type: vless
-  server: www.gov.se
-  port: 8080
-  uuid: 989d58b8-d2ea-4d28-b5ff-0f3cd078f2cf
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-238
-  type: vless
-  server: 38.145.220.193
-  port: 443
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-239
-  type: trojan
-  server: 104.18.35.86
-  port: 2096
-  password: '123456'
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-249
-  type: vless
-  server: 82.148.230.250
-  port: 443
-  uuid: bc912911-ebd1-4df7-85aa-8173ff03637c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-250
-  type: vless
-  server: 149.88.106.72
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-251
-  type: vless
-  server: 104.26.14.111
-  port: 2096
-  uuid: 87f11bac-7d5a-408b-877b-5436bf9a1485
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-252
-  type: vless
-  server: 57.129.131.200
-  port: 4443
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-253
-  type: vless
-  server: 82.118.16.187
-  port: 443
-  uuid: dc2259c4-388e-4285-ba18-df619b6672b6
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-254
-  type: trojan
-  server: f01.fzvip1.com
-  port: 27190
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: Farah_VPN-264
-  type: vless
-  server: 45.144.112.55
-  port: 443
-  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-265
-  type: vless
-  server: 95.174.68.188
-  port: 14430
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: Farah_VPN-296
-  type: vless
-  server: 43.155.208.90
-  port: 443
-  uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-307
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-37
   type: vmess
   server: 178.93.212.224
   port: 1270
@@ -950,7 +158,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-308
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-38
   type: vmess
   server: 178.93.212.170
   port: 1270
@@ -960,7 +168,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-309
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-39
   type: vmess
   server: 139.64.165.6
   port: 1270
@@ -970,7 +178,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: Farah_VPN-310
+- name: Farah_VPN-40
   type: vless
   server: 202.50.253.106
   port: 52014
@@ -978,19 +186,9 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: '@meliproxyy-321'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-51
   type: vmess
-  server: geforce-rtx.simproonline.biz.tr
-  port: 285
-  uuid: 3622fa34-2468-4335-be66-5befc20ddee0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-322'
-  type: vmess
-  server: 82.153.62.71
+  server: 38.91.101.201
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -998,139 +196,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-323'
+- name: 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-52
   type: vmess
-  server: 192.204.51.69
-  port: 38623
-  uuid: 3b3cde30-3d3f-4770-ba41-55843ac5ff75
+  server: 161.118.136.62
+  port: 23620
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-324
-  type: vless
-  server: 155.94.135.176
-  port: 443
-  uuid: 08c66d85-3958-48f7-9292-b09585e21774
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-325
-  type: vless
-  server: 31.76.19.245
-  port: 24445
-  uuid: 64f59576-d568-4ef5-a041-83aad7f48f99
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-326
-  type: vless
-  server: aizen-app-production.up.railway.app
-  port: 443
-  uuid: a6ec1f2a-7c88-4723-88b1-0e452e883887
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-327
-  type: vless
-  server: 159.89.87.21
-  port: 28190
-  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-328
-  type: vless
-  server: 01--ir.napsternetx.ir
-  port: 1014
-  uuid: a8d41546-37ba-4be7-b466-a6b4075650ca
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-329
-  type: vless
-  server: app-sh-7.worlds-aii-agents.com
-  port: 443
-  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-330
-  type: vless
-  server: panel.jorvexo.ir
-  port: 1152
-  uuid: 83c8ff7b-7be9-4235-aaff-ea03630af89f
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-331
-  type: vless
-  server: 87.107.206.205
-  port: 5080
-  uuid: 69171720-659b-4b76-95cc-90eba815a3b2
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-332
-  type: vless
-  server: fi12.h1cloud.net
-  port: 25346
-  uuid: eb49d7c0-b97f-470a-86eb-323587467980
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-333
-  type: vless
-  server: 185.198.247.241
-  port: 8443
-  uuid: 03a13bad-1d9a-4645-b00f-94716722a6ab
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-334
-  type: vless
-  server: 51.158.206.26
-  port: 23576
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-335
-  type: vless
-  server: 140.225.209.136
-  port: 24443
-  uuid: 17d461d2-2f7f-475c-95f0-668bc4ac4a9e
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-336
-  type: vless
-  server: 81.19.136.42
-  port: 443
-  uuid: 453d27a1-85e7-45ae-9d65-33cff23bdfee
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-337
-  type: vless
-  server: 185.223.57.113
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-338
-  type: vless
-  server: 104.17.145.145
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-357'
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-53
   type: vmess
-  server: 82.153.62.71
+  server: 82.153.62.35
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1138,9 +216,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-358'
+- name: 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-64
   type: vmess
-  server: 217.217.212.17
+  server: 195.86.42.144
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1148,9 +226,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-359'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-65
   type: vmess
-  server: 82.153.62.26
+  server: 172.111.36.205
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1158,19 +236,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-360'
+- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-66
   type: vmess
-  server: 82.153.62.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-361'
-  type: vmess
-  server: 82.153.62.8
+  server: 91.134.35.106
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1178,19 +246,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-362'
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-67
   type: vmess
-  server: 95.155.131.114
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-363'
-  type: vmess
-  server: 95.177.87.46
+  server: 38.114.120.212
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1198,9 +256,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-364'
+- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-68
   type: vmess
-  server: 217.216.246.8
+  server: 149.34.243.244
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1208,93 +266,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-365
-  type: vless
-  server: 31.77.10.49
-  port: 443
-  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-366
-  type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-377
-  type: vless
-  server: 45.198.0.190
-  port: 8443
-  uuid: a6730fb5-a88f-4e9d-992d-e11d19c370d9
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-378
-  type: vless
-  server: 82.24.145.123
-  port: 443
-  uuid: 98ee4378-7ea1-4578-ba6d-c3bbe1d615bb
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-379
-  type: vless
-  server: leviko-de6039.shopingggg.ir
-  port: 443
-  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-380
-  type: vless
-  server: 84.75.64.154
-  port: 443
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-381
-  type: vless
-  server: 79.182.39.135
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-382
-  type: vless
-  server: 164.37.224.51
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-389'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-69
   type: vmess
-  server: 104.21.3.99
-  port: 443
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-390'
-  type: vmess
-  server: 172.67.190.164
-  port: 443
-  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-391'
-  type: vmess
-  server: 83.245.45.8
+  server: 38.86.135.159
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1302,167 +276,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-392'
-  type: vmess
-  server: 82.153.62.69
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-393'
-  type: vmess
-  server: 82.153.62.26
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-394
+- name: Farah_VPN-70
   type: vless
-  server: 149.40.57.135
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  server: cloud-de01.dynv6.net
+  port: 443
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-395
-  type: vless
-  server: de132.tcpnet.fun
-  port: 443
-  uuid: a8f26491-1297-40b8-bbec-8d2213fca049
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-396
-  type: vless
-  server: 144.31.171.20
-  port: 443
-  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-397
-  type: vless
-  server: 48.102.167.68
-  port: 443
-  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-398
-  type: vless
-  server: 83.243.86.209
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-399
-  type: vless
-  server: 84.75.64.151
-  port: 443
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-400
-  type: vless
-  server: 196.240.5.25
-  port: 443
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-401
+- name: Farah_VPN-71
   type: trojan
-  server: 90.98.22.173
-  port: 443
-  password: PZ21Lf0lOv43ISp3wWtpOg
+  server: op.bcv1.com
+  port: 11000
+  password: 38208e6f-9957-403d-a363-ab64e9664262
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-416
-  type: vless
-  server: 188.114.97.104
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
+- name: Farah_VPN-72
+  type: trojan
+  server: op.bcv1.com
+  port: 11000
+  password: da2ba9e8-dccd-44a5-ac80-dacbe128609c
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-417
-  type: vless
-  server: 188.114.97.104
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-418
-  type: vless
-  server: 104.24.54.184
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-419
-  type: vless
-  server: 104.24.54.184
-  port: 443
-  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-420
-  type: vless
-  server: url.valuenethealth.ir
-  port: 443
-  uuid: 152ed3d9-5311-1a3f-6221-f7273a0d2ec6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-421
-  type: vless
-  server: url.valuenethealth.ir
-  port: 443
-  uuid: 152ed3d9-5311-1a3f-6221-f7273a0d2ec6
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-422
-  type: vless
-  server: passgerdirtls04.passershopir9803.top
-  port: 443
-  uuid: 636ffdc5-8ec8-4901-b63c-6c1d2c3db959
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-423
-  type: vless
-  server: passgerdir03.passershopir9803.top
-  port: 443
-  uuid: 636ffdc5-8ec8-4901-b63c-6c1d2c3db959
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-432'
+- name: 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-81
   type: vmess
-  server: 168.222.66.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-433'
-  type: vmess
-  server: 82.153.62.8
+  server: 89.222.112.196
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1470,121 +310,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-434
-  type: vless
-  server: 93.152.211.149
-  port: 443
-  uuid: 035751c7-260e-5884-aba8-9f50273e0830
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-435
-  type: vless
-  server: 195.123.226.21
-  port: 443
-  uuid: 6589c320-db68-43cd-a273-b46299bab355
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-436
-  type: vless
-  server: 130.78.23.12
-  port: 443
-  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-437
-  type: vless
-  server: 5.104.74.56
-  port: 8443
-  uuid: 41ec94ff-d613-43e7-8dbd-ecafa037e74a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-438
-  type: vless
-  server: 109.172.54.170
-  port: 8443
-  uuid: 9f195b92-1122-51ce-84de-13f339786fed
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-439
-  type: vless
-  server: 77.92.157.140
-  port: 443
-  uuid: 07d78cd3-611b-45d9-a6fe-f167f4376940
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-440
-  type: vless
-  server: 80.173.69.130
-  port: 8443
-  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-441
-  type: vless
-  server: 91.98.98.152
-  port: 443
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-442
-  type: vless
-  server: 85.202.207.194
-  port: 443
-  uuid: 86a34033-54ba-43d7-9a8a-ca464b3c3d3e
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-443
-  type: vless
-  server: 150.241.87.52
-  port: 443
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-444
-  type: vless
-  server: sos.zompen.ir
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-445
-  type: vless
-  server: login.arakphone.ir
-  port: 1255
-  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-446
-  type: vless
-  server: login.arakphone.ir
-  port: 13323
-  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-447
-  type: vless
-  server: beta.altheora.ir
-  port: 42188
-  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-464'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-82
   type: vmess
-  server: 217.217.212.17
+  server: 172.111.36.149
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1592,33 +320,19 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-465
-  type: vless
-  server: 130.78.23.12
-  port: 443
-  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-466
-  type: vless
-  server: 5.8.93.203
-  port: 443
-  uuid: dcd76488-b856-490f-8a0c-29a11dd0d522
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-467
-  type: vless
-  server: 87.120.106.147
-  port: 443
-  uuid: dcd76488-b856-490f-8a0c-29a11dd0d522
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-472'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-83
   type: vmess
-  server: 87.83.235.6
+  server: 66.163.114.233
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-84
+  type: vmess
+  server: 91.134.35.39
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1626,7 +340,443 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-473'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-85
+  type: vmess
+  server: 95.173.217.122
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-86
+  type: vmess
+  server: 38.22.17.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-87
+  type: vmess
+  server: 38.91.107.11
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-88
+  type: vmess
+  server: 162.251.60.11
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-89
+  type: vmess
+  server: 172.252.128.42
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-90
+  type: vmess
+  server: 216.152.155.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-101
+  type: vmess
+  server: 173.208.207.210
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-102
+  type: vmess
+  server: 169.197.140.227
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-103
+  type: vmess
+  server: 40.160.12.168
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-104
+  type: vmess
+  server: 168.138.43.75
+  port: 80
+  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-105
+  type: vmess
+  server: 172.236.252.162
+  port: 443
+  uuid: a7e26545-0fb8-4d50-94bc-3740d57a33e8
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-106
+  type: trojan
+  server: www.wto.org
+  port: 8443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
+  type: vmess
+  server: 172.111.36.126
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-117
+  type: vmess
+  server: 162.251.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-118
+  type: vless
+  server: 67.220.73.204
+  port: 16016
+  uuid: 814bd064-544d-4255-a070-5705c03f6da9
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-119
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-130
+  type: vmess
+  server: 23.166.88.92
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-131
+  type: vmess
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-132
+  type: vmess
+  server: 64.204.147.107
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-133
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-134
+  type: vless
+  server: ov-france1.09vpn.com
+  port: 80
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-145
+  type: vmess
+  server: 185.164.175.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-146
+  type: vmess
+  server: 185.164.175.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-147
+  type: vmess
+  server: 172.111.36.156
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-148
+  type: vmess
+  server: 216.106.180.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-149
+  type: vmess
+  server: 216.106.180.128
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
+  type: vmess
+  server: 38.64.138.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-151
+  type: vmess
+  server: 169.197.141.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-162
+  type: vmess
+  server: 87.249.134.168
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-163
+  type: vmess
+  server: 67.220.74.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-164
+  type: vmess
+  server: 167.88.62.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-165
+  type: vmess
+  server: 38.91.100.162
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-186
+  type: vmess
+  server: 95.177.87.58
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-187
+  type: vmess
+  server: 68.67.199.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-188
+  type: vmess
+  server: 82.152.192.31
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-189
+  type: vmess
+  server: 38.64.138.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-190
+  type: vmess
+  server: 169.197.141.121
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-191
+  type: vmess
+  server: 178.93.212.222
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-202
+  type: vmess
+  server: 91.134.54.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-203
+  type: vmess
+  server: 178.93.212.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-204
+  type: vless
+  server: node-uk.connectsuite.org
+  port: 8443
+  uuid: c08f0056-7a6d-4931-813b-aaa3cdd00aed
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-205
+  type: vless
+  server: 159.195.207.238
+  port: 49313
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-206
+  type: vless
+  server: 216.106.187.170
+  port: 443
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🏳️ Join+Telegram:@Farah_VPN 🏳️-217
+  type: vmess
+  server: 168.222.66.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-218
+  type: vmess
+  server: 80.174.120.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇪🇬 Join+Telegram:@Farah_VPN 🇪🇬-219
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -1636,7 +786,39 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-474'
+- name: Farah_VPN-220
+  type: vless
+  server: 179.254.166.8
+  port: 443
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-221
+  type: vless
+  server: 94.159.98.82
+  port: 2053
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-222
+  type: vless
+  server: aisplay.ais.co.th
+  port: 80
+  uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-223
+  type: vless
+  server: 104.18.109.147
+  port: 2052
+  uuid: c29d39bd-92a4-45db-bb61-56013998617c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇹🇯 Join+Telegram:@Farah_VPN 🇹🇯-234
   type: vmess
   server: 186.241.190.6
   port: 11371
@@ -1646,9 +828,33 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-475'
+- name: Farah_VPN-235
+  type: vless
+  server: london1.herfeishoo20.com
+  port: 443
+  uuid: 05c1e0ae-20b2-497e-b3fb-4ec61d80c005
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-236
+  type: vless
+  server: 179.254.166.6
+  port: 443
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-237
+  type: trojan
+  server: 47.250.84.25
+  port: 443
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-247
   type: vmess
-  server: 158.173.196.72
+  server: 23.166.88.92
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1656,97 +862,29 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-476
-  type: vless
-  server: 158.173.196.71
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-477
-  type: vless
-  server: 45.132.180.94
-  port: 443
-  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-478
-  type: vless
-  server: durov.sky-vault.top
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-479
-  type: vless
-  server: 83.243.86.217
-  port: 8443
-  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-480
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-481
-  type: vless
-  server: 45.144.53.235
-  port: 443
-  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-482
-  type: vless
-  server: gmb.khinikadze.com
-  port: 443
-  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-483
-  type: vless
-  server: bmnuotdrq5.sivnaro.ir
-  port: 220
-  uuid: b12d579f-2334-46ed-9145-c8087c61069f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-484
-  type: vless
-  server: fj0pb6480s.carthor.ir
-  port: 200
-  uuid: 782455ac-da44-498b-b36c-1281d00ef343
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-485
-  type: vless
-  server: 31.76.30.224
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-486
-  type: vless
-  server: 31.76.30.253
-  port: 8010
-  uuid: 43875cea-4940-4e9c-8362-b3858171968f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: '@meliproxyy-502'
+- name: 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-248
   type: vmess
-  server: 195.86.42.144
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-249
+  type: vmess
+  server: 87.82.61.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-250
+  type: vmess
+  server: 185.164.175.26
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -1754,7 +892,145 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-503'
+- name: 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-251
+  type: vmess
+  server: 185.164.175.33
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-252
+  type: vmess
+  server: 216.106.180.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-253
+  type: vmess
+  server: 38.64.138.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-254
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-265
+  type: vmess
+  server: 87.249.134.168
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-266
+  type: vmess
+  server: 67.220.74.148
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-267
+  type: vmess
+  server: 167.88.62.125
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-268
+  type: vmess
+  server: 38.91.100.162
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-269
+  type: vmess
+  server: 92.113.194.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇹🇭 Join+Telegram:@Farah_VPN 🇹🇭-270
+  type: vmess
+  server: 158.173.247.130
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-271
+  type: vmess
+  server: 169.197.141.74
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-272
+  type: vmess
+  server: 151.245.149.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇱🇺 Join+Telegram:@Farah_VPN 🇱🇺-283
+  type: vmess
+  server: 158.173.198.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇳🇴 Join+Telegram:@Farah_VPN 🇳🇴-284
+  type: vmess
+  server: 82.40.51.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-285
   type: vmess
   server: 178.94.213.8
   port: 1270
@@ -1764,301 +1040,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-504
-  type: vless
-  server: 72.57.78.170
-  port: 443
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-505
-  type: vless
-  server: 72.57.78.170
-  port: 443
-  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-506
-  type: vless
-  server: 93.152.211.149
-  port: 443
-  uuid: 035751c7-260e-5884-aba8-9f50273e0830
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-507
-  type: vless
-  server: 158.173.197.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-508
-  type: vless
-  server: 164.37.224.51
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-509
-  type: vless
-  server: 45.132.180.124
-  port: 443
-  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-518
-  type: vless
-  server: 91.92.155.128
-  port: 443
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-519
-  type: vless
-  server: 151.145.192.109
-  port: 443
-  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-520
-  type: vless
-  server: dell.agatecore.ru
-  port: 443
-  uuid: 2e24be61-26d7-45e2-8dea-b2598ba71e59
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-521
-  type: vless
-  server: 196.240.4.31
-  port: 443
-  uuid: 7bfb47d6-6f0a-4f9a-a20c-06e0b13f891a
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-522
-  type: vless
-  server: 85.117.240.159
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-523
-  type: vless
-  server: us1.transitbp2systems.com
-  port: 443
-  uuid: f1811eb4-f1c0-11f1-992d-bae97b3a6843
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-524
-  type: vless
-  server: mail51.hotservice.icu
-  port: 443
-  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-525
-  type: vless
-  server: dashboard57.hotservice.icu
-  port: 443
-  uuid: c442e9d0-aff6-491d-ab85-9ed154461b81
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-526
-  type: vless
-  server: mail12.hotservice.icu
-  port: 443
-  uuid: c442e9d0-aff6-491d-ab85-9ed154461b81
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-536'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-286
   type: vmess
-  server: dashboard.nixonthost.top
-  port: 41042
-  uuid: d11d427d-8d10-4ef9-b45e-444f884cd06b
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-537'
-  type: vmess
-  server: 38.91.107.49
-  port: 18000
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-538
-  type: vless
-  server: beta.altheora.ir
-  port: 42188
-  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-539
-  type: vless
-  server: ultra.yaghoote-sorkh.ir
-  port: 5600
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-540
-  type: vless
-  server: ultra.yaghoote-sorkh.ir
-  port: 5601
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-541
-  type: vless
-  server: ultra.yaghoote-sorkh.ir
-  port: 5602
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-542
-  type: vless
-  server: ultra.yaghoote-sorkh.ir
-  port: 5603
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-543
-  type: vless
-  server: zeus-2.yaghoote-sorkh.ir
-  port: 5511
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-544
-  type: vless
-  server: sos.zompen.ir
-  port: 2087
-  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-545
-  type: vless
-  server: login.arakphone.ir
-  port: 9742
-  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-546
-  type: vless
-  server: us1.transitbp2systems.com
-  port: 443
-  uuid: f1811eb4-f1c0-11f1-992d-bae97b3a6843
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-547
-  type: vless
-  server: login.arakphone.ir
-  port: 1255
-  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-548
-  type: vless
-  server: zeus-2.yaghoote-sabz.ir
-  port: 5508
-  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-549
-  type: vless
-  server: app-sh-7.worlds-aii-agents.com
-  port: 443
-  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-565
-  type: vless
-  server: 178.83.209.106
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-566
-  type: vless
-  server: 84.32.209.47
-  port: 443
-  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-567
-  type: vless
-  server: 85.234.84.227
-  port: 443
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-568
-  type: vless
-  server: 88.216.127.93
-  port: 443
-  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-569
-  type: vless
-  server: 193.23.215.75
-  port: 443
-  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-570
-  type: vless
-  server: 85.234.91.98
-  port: 443
-  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-571
-  type: vless
-  server: 31.56.12.95
-  port: 20443
-  uuid: e0173f6f-04ad-4c86-b00f-8f73191beac7
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-579'
-  type: vmess
-  server: 195.86.42.144
+  server: 172.111.36.156
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2066,9 +1050,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-580'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-287
   type: vmess
-  server: 162.19.82.57
+  server: 216.106.180.128
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2076,241 +1060,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-581
-  type: vless
-  server: kioz.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-582
-  type: vless
-  server: vvl2.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-583
-  type: vless
-  server: elie.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-584
-  type: vless
-  server: wb4.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-585
-  type: vless
-  server: wbam.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-586
-  type: vless
-  server: webam2.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-587
-  type: vless
-  server: amvb.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-588
-  type: vless
-  server: webam3.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-589
-  type: vless
-  server: webam1.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-590
-  type: vless
-  server: wab22.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-591
-  type: vless
-  server: swdell.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-592
-  type: vless
-  server: al22.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-593
-  type: vless
-  server: brzz.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-594
-  type: vless
-  server: amcw.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-595
-  type: vless
-  server: hvv3.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-596
-  type: vless
-  server: prs1.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-597
-  type: vless
-  server: spi.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-598
-  type: vless
-  server: amst.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-599
-  type: vless
-  server: amww.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-600
-  type: vless
-  server: new.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-601
-  type: vless
-  server: hlvv.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-602
-  type: vless
-  server: pst.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-603
-  type: vless
-  server: pizze.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-604
-  type: vless
-  server: alle.hnetia.ir
-  port: 80
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-605
-  type: vless
-  server: swvv.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-606
-  type: vless
-  server: lioz.freezen.shop
-  port: 2053
-  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-607
-  type: vless
-  server: ci.cloudof1.ir
-  port: 2053
-  uuid: 2aad78e0-bb27-49cd-a116-3e5ea45f70df
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-608
-  type: vless
-  server: 196.196.148.85
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-609
-  type: vless
-  server: mail51.hotservice.icu
-  port: 443
-  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-643'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-288
   type: vmess
-  server: 185.222.203.6
+  server: 68.67.199.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2318,9 +1070,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '@meliproxyy-644'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-299
   type: vmess
-  server: 172.111.130.8
+  server: 157.254.251.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2328,345 +1080,287 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-645
-  type: vless
-  server: 178.83.150.7
-  port: 52014
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-646
-  type: vless
-  server: 31.172.71.141
-  port: 443
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-647
-  type: vless
-  server: mail12.hotservice.icu
-  port: 443
-  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: meliproxyy-648
-  type: vless
-  server: 48.103.230.79
-  port: 443
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: '@meliproxyy-655'
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-300
   type: vmess
-  server: 31.76.11.83
-  port: 22366
-  uuid: 632cfa69-ae00-49d1-81e0-554979d1e9fa
+  server: 185.215.133.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-301
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-656
+- name: Farah_VPN-302
   type: vless
-  server: s47-sp81-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-657
-  type: vless
-  server: s47-sp81-pr.zarveto.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-658
-  type: vless
-  server: s61-de1119-npd.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-659
-  type: vless
-  server: s61-de1119-pr.torvixa.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-660
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-661
-  type: vless
-  server: s01-fi-1011-up-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-662
-  type: vless
-  server: s01-fi-1011-up-pr.qemlira.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-663
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-664
-  type: vless
-  server: s117-klpm-93-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-665
-  type: vless
-  server: s117-qqyz-93-pr.torqena.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-666
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-667
-  type: vless
-  server: s99-wssl-29-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-668
-  type: vless
-  server: s99-isvq-29-pr.melqora.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-669
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-670
-  type: vless
-  server: s87-zhjl-215-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-671
-  type: vless
-  server: s87-qozx-215-pr.virelta.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-672
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-673
-  type: vless
-  server: s93-uskj-61-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-674
-  type: vless
-  server: s93-xnbi-61-pr.zaverno.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-675
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-676
-  type: vless
-  server: s17-al-0911-up-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-677
-  type: vless
-  server: s17-al-0911-up-pr.nelqora.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-678
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-679
-  type: vless
-  server: s101-alyp-83-np.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-680
-  type: vless
-  server: s101-wypo-83-pr.melqora.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-681
-  type: vless
-  server: s47-rel.gamerskadeh.ir
-  port: 443
-  uuid: 058cf952-988c-443b-848e-f6308572b67d
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: meliproxyy-682
-  type: vless
-  server: 193.160.140.99
-  port: 443
-  uuid: fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87
+  server: ov-germany1.09vpn.com
+  port: 80
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-683
+- name: Farah_VPN-303
+  type: trojan
+  server: 159.69.25.32
+  port: 2053
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-313
   type: vless
-  server: 45.151.71.164
+  server: 104.26.13.31
+  port: 8080
+  uuid: 3e06b1db-2efb-446e-ba2d-68850dfd2f9d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-324
+  type: vless
+  server: 62.210.91.2
+  port: 23576
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: Farah_VPN-325
+  type: vless
+  server: 47.77.239.41
   port: 443
-  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: meliproxyy-684
+- name: Farah_VPN-326
   type: vless
-  server: 147.45.47.83
+  server: 187.55.160.179
   port: 443
-  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  uuid: 7335723e-8a3e-450e-a192-8c6164c10b97
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: Farah_VPN-327
+  type: vless
+  server: 13.140.56.100
+  port: 14430
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-685
-  type: vless
-  server: 45.151.71.147
+- name: '@meliproxyy-338'
+  type: vmess
+  server: 104.21.3.99
   port: 443
-  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: meliproxyy-686
-  type: vless
-  server: 47.253.226.114
+- name: '@meliproxyy-339'
+  type: vmess
+  server: 172.67.190.164
   port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: meliproxyy-687
-  type: vless
-  server: 47.253.226.114
-  port: 443
-  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+- name: '@meliproxyy-340'
+  type: vmess
+  server: 83.245.45.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: meliproxyy-729
-  type: vless
-  server: 13.135.160.74
-  port: 22223
-  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+- name: '@meliproxyy-341'
+  type: vmess
+  server: 82.153.62.69
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
-  tls: false
+  tls: true
   skip-cert-verify: true
-- name: meliproxyy-730
+- name: '@meliproxyy-342'
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-343
   type: vless
-  server: 178.83.150.7
+  server: 149.40.57.135
   port: 52014
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-731
+- name: meliproxyy-344
   type: vless
-  server: 90.98.1.104
+  server: de132.tcpnet.fun
   port: 443
-  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  uuid: a8f26491-1297-40b8-bbec-8d2213fca049
   udp: true
   tls: true
   skip-cert-verify: true
-- name: meliproxyy-732
+- name: meliproxyy-345
   type: vless
-  server: port.zorfel.ir
-  port: 2028
-  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  server: 144.31.171.20
+  port: 443
+  uuid: 743064d5-f1d6-4c04-bc2d-280eb047a750
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-346
+  type: vless
+  server: 91.98.98.152
+  port: 443
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
   udp: true
   tls: false
   skip-cert-verify: true
-- name: meliproxyy-733
+- name: meliproxyy-347
   type: vless
-  server: 167.82.66.30
+  server: 48.102.167.68
   port: 443
-  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  uuid: 9f6cb107-93db-4b1a-baf8-8b557d9f0921
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-348
+  type: vless
+  server: 83.243.86.209
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-349
+  type: vless
+  server: 31.77.10.49
+  port: 443
+  uuid: ec602fad-a5af-4b6f-91d0-977bf97b1d2f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-350
+  type: vless
+  server: 84.75.64.151
+  port: 443
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-351
+  type: vless
+  server: 196.240.5.25
+  port: 443
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇩🇪DE_11_@proxy_kafee-742
+- name: meliproxyy-352
+  type: trojan
+  server: 90.98.22.173
+  port: 443
+  password: PZ21Lf0lOv43ISp3wWtpOg
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-369
+  type: vless
+  server: 188.114.97.104
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-370
+  type: vless
+  server: 188.114.97.104
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-371
+  type: vless
+  server: 104.24.54.184
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-372
+  type: vless
+  server: 104.24.54.184
+  port: 443
+  uuid: 50414e45-4c5f-5a45-5553-aa9bb4394120
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-373
+  type: vless
+  server: url.valuenethealth.ir
+  port: 443
+  uuid: 152ed3d9-5311-1a3f-6221-f7273a0d2ec6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-374
+  type: vless
+  server: url.valuenethealth.ir
+  port: 443
+  uuid: 152ed3d9-5311-1a3f-6221-f7273a0d2ec6
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-375
+  type: vless
+  server: passgerdirtls04.passershopir9803.top
+  port: 443
+  uuid: 636ffdc5-8ec8-4901-b63c-6c1d2c3db959
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-376
+  type: vless
+  server: passgerdir03.passershopir9803.top
+  port: 443
+  uuid: 636ffdc5-8ec8-4901-b63c-6c1d2c3db959
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-385'
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-386'
   type: vmess
   server: 82.153.62.8
   port: 1270
@@ -2676,9 +1370,121 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸US_12_@proxy_kafee-743
+- name: meliproxyy-387
+  type: vless
+  server: 93.152.211.149
+  port: 443
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-388
+  type: vless
+  server: 195.123.226.21
+  port: 443
+  uuid: 6589c320-db68-43cd-a273-b46299bab355
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-389
+  type: vless
+  server: 130.78.23.12
+  port: 443
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-390
+  type: vless
+  server: 5.104.74.56
+  port: 8443
+  uuid: 41ec94ff-d613-43e7-8dbd-ecafa037e74a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-391
+  type: vless
+  server: 109.172.54.170
+  port: 8443
+  uuid: 9f195b92-1122-51ce-84de-13f339786fed
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-392
+  type: vless
+  server: 77.92.157.140
+  port: 443
+  uuid: 07d78cd3-611b-45d9-a6fe-f167f4376940
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-393
+  type: vless
+  server: 80.173.69.130
+  port: 8443
+  uuid: 62deeb41-1e34-49e7-9b95-a06f31adce47
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-394
+  type: vless
+  server: 91.98.98.152
+  port: 443
+  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-395
+  type: vless
+  server: 85.202.207.194
+  port: 443
+  uuid: 86a34033-54ba-43d7-9a8a-ca464b3c3d3e
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-396
+  type: vless
+  server: 150.241.87.52
+  port: 443
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-397
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-398
+  type: vless
+  server: login.arakphone.ir
+  port: 1255
+  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-399
+  type: vless
+  server: login.arakphone.ir
+  port: 13323
+  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-400
+  type: vless
+  server: beta.altheora.ir
+  port: 42188
+  uuid: 2e573239-9b3e-42ce-bdea-56d35cfbd86b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-417'
   type: vmess
-  server: 172.111.38.246
+  server: 217.217.212.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2686,7 +1492,763 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇵🇹PT_13_@proxy_kafee-744
+- name: meliproxyy-418
+  type: vless
+  server: 130.78.23.12
+  port: 443
+  uuid: 2b884bbc-5674-4360-a782-62189b5ec314
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-419
+  type: vless
+  server: 5.8.93.203
+  port: 443
+  uuid: dcd76488-b856-490f-8a0c-29a11dd0d522
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-420
+  type: vless
+  server: 87.120.106.147
+  port: 443
+  uuid: dcd76488-b856-490f-8a0c-29a11dd0d522
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-425'
+  type: vmess
+  server: 95.155.131.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-426'
+  type: vmess
+  server: 217.216.246.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-427'
+  type: vmess
+  server: 87.83.235.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-428'
+  type: vmess
+  server: 217.217.212.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-429'
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-430'
+  type: vmess
+  server: 186.241.190.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-431'
+  type: vmess
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-432'
+  type: vmess
+  server: 158.173.196.72
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-433
+  type: vless
+  server: 158.173.196.71
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-434
+  type: vless
+  server: 45.132.180.94
+  port: 443
+  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-435
+  type: vless
+  server: durov.sky-vault.top
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-436
+  type: vless
+  server: 83.243.86.217
+  port: 8443
+  uuid: c53ea5e9-ed8b-4990-805d-7f1d6451426c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-437
+  type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-438
+  type: vless
+  server: 45.144.53.235
+  port: 443
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-439
+  type: vless
+  server: gmb.khinikadze.com
+  port: 443
+  uuid: 3a308c69-233d-4f01-95cb-e9a3e394ee5f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-440
+  type: vless
+  server: bmnuotdrq5.sivnaro.ir
+  port: 220
+  uuid: b12d579f-2334-46ed-9145-c8087c61069f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-441
+  type: vless
+  server: fj0pb6480s.carthor.ir
+  port: 200
+  uuid: 782455ac-da44-498b-b36c-1281d00ef343
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-442
+  type: vless
+  server: 31.76.30.224
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-443
+  type: vless
+  server: 31.76.30.253
+  port: 8010
+  uuid: 43875cea-4940-4e9c-8362-b3858171968f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-463'
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-464'
+  type: vmess
+  server: 178.94.213.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-465
+  type: vless
+  server: 72.57.78.170
+  port: 443
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-466
+  type: vless
+  server: 72.57.78.170
+  port: 443
+  uuid: 30371d35-af2a-4ed4-a7c7-d45a03a37a4d
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-467
+  type: vless
+  server: 93.152.211.149
+  port: 443
+  uuid: 035751c7-260e-5884-aba8-9f50273e0830
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-468
+  type: vless
+  server: 158.173.197.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-469
+  type: vless
+  server: 164.37.224.51
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-470
+  type: vless
+  server: 45.132.180.124
+  port: 443
+  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-479
+  type: vless
+  server: 91.92.155.128
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-480
+  type: vless
+  server: 151.145.192.109
+  port: 443
+  uuid: 04bceda2-98aa-4de4-bdf5-868773e552bb
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-481
+  type: vless
+  server: dell.agatecore.ru
+  port: 443
+  uuid: 2e24be61-26d7-45e2-8dea-b2598ba71e59
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-482
+  type: vless
+  server: 196.240.4.31
+  port: 443
+  uuid: 7bfb47d6-6f0a-4f9a-a20c-06e0b13f891a
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-483
+  type: vless
+  server: 85.117.240.159
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-484
+  type: vless
+  server: us1.transitbp2systems.com
+  port: 443
+  uuid: f1811eb4-f1c0-11f1-992d-bae97b3a6843
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-485
+  type: vless
+  server: mail51.hotservice.icu
+  port: 443
+  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-486
+  type: vless
+  server: dashboard57.hotservice.icu
+  port: 443
+  uuid: c442e9d0-aff6-491d-ab85-9ed154461b81
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-487
+  type: vless
+  server: mail12.hotservice.icu
+  port: 443
+  uuid: c442e9d0-aff6-491d-ab85-9ed154461b81
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-497'
+  type: vmess
+  server: dashboard.nixonthost.top
+  port: 41042
+  uuid: d11d427d-8d10-4ef9-b45e-444f884cd06b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-498'
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-499
+  type: vless
+  server: beta.altheora.ir
+  port: 42188
+  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-500
+  type: vless
+  server: ultra.yaghoote-sorkh.ir
+  port: 5600
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-501
+  type: vless
+  server: ultra.yaghoote-sorkh.ir
+  port: 5601
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-502
+  type: vless
+  server: ultra.yaghoote-sorkh.ir
+  port: 5602
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-503
+  type: vless
+  server: ultra.yaghoote-sorkh.ir
+  port: 5603
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-504
+  type: vless
+  server: zeus-2.yaghoote-sorkh.ir
+  port: 5511
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-505
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-506
+  type: vless
+  server: login.arakphone.ir
+  port: 9742
+  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-507
+  type: vless
+  server: us1.transitbp2systems.com
+  port: 443
+  uuid: f1811eb4-f1c0-11f1-992d-bae97b3a6843
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-508
+  type: vless
+  server: login.arakphone.ir
+  port: 1255
+  uuid: bc0965a7-f3a2-41e7-a93e-6e8de5853d0c
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-509
+  type: vless
+  server: zeus-2.yaghoote-sabz.ir
+  port: 5508
+  uuid: 596604ed-d207-4fa6-be66-3a5100c69fb1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-510
+  type: vless
+  server: app-sh-7.worlds-aii-agents.com
+  port: 443
+  uuid: 08af031d-a1a8-4e1c-be3b-f99c89d428b3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-526
+  type: vless
+  server: 178.83.209.106
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-527
+  type: vless
+  server: 84.32.209.47
+  port: 443
+  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-528
+  type: vless
+  server: 85.234.84.227
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-529
+  type: vless
+  server: 88.216.127.93
+  port: 443
+  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-530
+  type: vless
+  server: 193.23.215.75
+  port: 443
+  uuid: 01a27ee7-ec5c-7763-86ed-769daebeb688
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-531
+  type: vless
+  server: 85.234.91.98
+  port: 443
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-532
+  type: vless
+  server: 31.56.12.95
+  port: 20443
+  uuid: e0173f6f-04ad-4c86-b00f-8f73191beac7
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-540'
+  type: vmess
+  server: 195.86.42.144
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-541'
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-542
+  type: vless
+  server: kioz.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-543
+  type: vless
+  server: vvl2.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-544
+  type: vless
+  server: elie.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-545
+  type: vless
+  server: wb4.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-546
+  type: vless
+  server: wbam.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-547
+  type: vless
+  server: webam2.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-548
+  type: vless
+  server: amvb.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-549
+  type: vless
+  server: webam3.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-550
+  type: vless
+  server: webam1.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-551
+  type: vless
+  server: wab22.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-552
+  type: vless
+  server: swdell.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-553
+  type: vless
+  server: al22.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-554
+  type: vless
+  server: brzz.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-555
+  type: vless
+  server: amcw.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-556
+  type: vless
+  server: hvv3.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-557
+  type: vless
+  server: prs1.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-558
+  type: vless
+  server: spi.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-559
+  type: vless
+  server: amst.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-560
+  type: vless
+  server: amww.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-561
+  type: vless
+  server: new.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-562
+  type: vless
+  server: hlvv.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-563
+  type: vless
+  server: pst.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-564
+  type: vless
+  server: pizze.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-565
+  type: vless
+  server: alle.hnetia.ir
+  port: 80
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-566
+  type: vless
+  server: swvv.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-567
+  type: vless
+  server: lioz.freezen.shop
+  port: 2053
+  uuid: 7cd19b78-82d9-41a7-ab3b-deb35a923496
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-568
+  type: vless
+  server: ci.cloudof1.ir
+  port: 2053
+  uuid: 2aad78e0-bb27-49cd-a116-3e5ea45f70df
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-569
+  type: vless
+  server: 196.196.148.85
+  port: 443
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-570
+  type: vless
+  server: mail51.hotservice.icu
+  port: 443
+  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-604'
   type: vmess
   server: 185.222.203.6
   port: 11371
@@ -2696,19 +2258,9 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: 🇳🇴NO_14_@proxy_kafee-745
+- name: '@meliproxyy-605'
   type: vmess
-  server: 82.40.51.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-- name: 🇧🇪BE_15_@proxy_kafee-746
-  type: vmess
-  server: 82.152.192.110
+  server: 172.111.130.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -2716,7 +2268,747 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-- name: '🇩🇪 Telegram : @proxy_kafee-747'
+- name: meliproxyy-606
+  type: vless
+  server: 178.83.150.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-607
+  type: vless
+  server: 31.172.71.141
+  port: 443
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-608
+  type: vless
+  server: mail12.hotservice.icu
+  port: 443
+  uuid: 8625c9ef-c3a2-4721-84a1-196a96304e39
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-609
+  type: vless
+  server: 48.103.230.79
+  port: 443
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-616'
+  type: vmess
+  server: 31.76.11.83
+  port: 22366
+  uuid: 632cfa69-ae00-49d1-81e0-554979d1e9fa
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-617
+  type: vless
+  server: s47-sp81-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-618
+  type: vless
+  server: s47-sp81-pr.zarveto.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-619
+  type: vless
+  server: s61-de1119-npd.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-620
+  type: vless
+  server: s61-de1119-pr.torvixa.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-621
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-622
+  type: vless
+  server: s01-fi-1011-up-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-623
+  type: vless
+  server: s01-fi-1011-up-pr.qemlira.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-624
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-625
+  type: vless
+  server: s117-klpm-93-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-626
+  type: vless
+  server: s117-qqyz-93-pr.torqena.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-627
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-628
+  type: vless
+  server: s99-wssl-29-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-629
+  type: vless
+  server: s99-isvq-29-pr.melqora.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-630
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-631
+  type: vless
+  server: s87-zhjl-215-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-632
+  type: vless
+  server: s87-qozx-215-pr.virelta.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-633
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-634
+  type: vless
+  server: s93-uskj-61-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-635
+  type: vless
+  server: s93-xnbi-61-pr.zaverno.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-636
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-637
+  type: vless
+  server: s17-al-0911-up-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-638
+  type: vless
+  server: s17-al-0911-up-pr.nelqora.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-639
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-640
+  type: vless
+  server: s101-alyp-83-np.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-641
+  type: vless
+  server: s101-wypo-83-pr.melqora.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-642
+  type: vless
+  server: s47-rel.gamerskadeh.ir
+  port: 443
+  uuid: 058cf952-988c-443b-848e-f6308572b67d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-643
+  type: vless
+  server: 193.160.140.99
+  port: 443
+  uuid: fd0a5c32-afc0-4d57-b95a-ca6ec8f93e87
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-644
+  type: vless
+  server: 45.151.71.164
+  port: 443
+  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-645
+  type: vless
+  server: 147.45.47.83
+  port: 443
+  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-646
+  type: vless
+  server: 45.151.71.147
+  port: 443
+  uuid: 8a1f8853-9a71-4ef2-a64c-4f0a94c2e14b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-647
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-648
+  type: vless
+  server: 47.253.226.114
+  port: 443
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-690
+  type: vless
+  server: 13.135.160.74
+  port: 22223
+  uuid: e4514801-0d5a-42ba-869f-39bd605aef9e
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-691
+  type: vless
+  server: 178.83.150.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-692
+  type: vless
+  server: 90.98.1.104
+  port: 443
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-693
+  type: vless
+  server: port.zorfel.ir
+  port: 2028
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-694
+  type: vless
+  server: 167.82.66.30
+  port: 443
+  uuid: 0315ec31-b79d-4142-8e9b-d31471152e56
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-703
+  type: vless
+  server: 194.77.69.132
+  port: 443
+  uuid: 3eb28e94-7137-4597-9cc1-e54481ca1f52
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-704
+  type: vless
+  server: 140.225.209.136
+  port: 24443
+  uuid: 0d9f2665-9672-40a0-9bf8-3c7e551ffe6b
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-705
+  type: vless
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-706
+  type: vless
+  server: 162.159.130.234
+  port: 2083
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-707
+  type: vless
+  server: cat-i.armtech.ir
+  port: 443
+  uuid: 28c307e5-a16c-45f5-9db3-fe6fe0d65e54
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-708
+  type: vless
+  server: ee22.tcpdoor.net
+  port: 443
+  uuid: 317dcdbd-41cf-48b3-a5a0-70002e0fcd44
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-709
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-710
+  type: vless
+  server: 194.45.47.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-711
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-712
+  type: vless
+  server: 104.17.157.48
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-713
+  type: vless
+  server: 31.77.104.156
+  port: 16382
+  uuid: 6b5a9ca0-c895-49cd-a1b0-df872251279f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-714
+  type: vless
+  server: d13nis2ifyk18x.cloudfront.net
+  port: 443
+  uuid: df1b2741-f059-4ef1-8de9-f7fec189153c
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-715
+  type: vless
+  server: www.muvrel.ir
+  port: 8080
+  uuid: e9365952-ddc7-a664-8c8f-66ac13a9ae38
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-716
+  type: vless
+  server: 172.64.150.13
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-717
+  type: vless
+  server: 185.193.30.94
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-718
+  type: vless
+  server: 217.217.212.43
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-719
+  type: vless
+  server: 104.17.145.145
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-720
+  type: vless
+  server: 104.26.14.111
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-721
+  type: vless
+  server: 79.182.72.146
+  port: 443
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-722
+  type: vless
+  server: 104.17.138.33
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-723
+  type: vless
+  server: 104.17.145.43
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-724
+  type: vless
+  server: 79.127.141.110
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-725
+  type: vless
+  server: 45.131.4.255
+  port: 2083
+  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-749'
+  type: vmess
+  server: 172.67.153.127
+  port: 443
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-750'
+  type: vmess
+  server: www.windowsmsidownloads.com
+  port: 443
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '@meliproxyy-751'
+  type: vmess
+  server: 172.111.146.64
+  port: 80
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: '@meliproxyy-752'
+  type: vmess
+  server: 168.222.66.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-753
+  type: vless
+  server: tajomk.co.uk
+  port: 2083
+  uuid: b56a7590-d6fc-461f-8bbf-bbaa02e33747
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-754
+  type: vless
+  server: 45.86.61.133
+  port: 443
+  uuid: e2f3ddd0-10f1-421f-b684-4c943986da65
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-755
+  type: vless
+  server: 9.247.23.209
+  port: 443
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-756
+  type: vless
+  server: 185.121.179.122
+  port: 443
+  uuid: 63c5f8b3-3d3d-46a9-ae1f-58635cdaf891
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-757
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-758
+  type: vless
+  server: 149.88.106.72
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-759
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-760
+  type: vless
+  server: 31.56.18.99
+  port: 443
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-773
+  type: vless
+  server: 31.56.18.99
+  port: 443
+  uuid: 0ef68b29-266e-4e0a-b935-eaa02975a439
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-774
+  type: vless
+  server: sos.zompen.ir
+  port: 2087
+  uuid: 3c100886-f0c3-49da-9b0d-626201511d35
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-775
+  type: vless
+  server: 191.217.215.228
+  port: 2096
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: meliproxyy-776
+  type: vless
+  server: holandpanel.parsclad.ir
+  port: 8080
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-777
+  type: vless
+  server: tr.parsclad.ir
+  port: 40924
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-778
+  type: vless
+  server: spark2.parsclad.ir
+  port: 7378
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-779
+  type: vless
+  server: spark4.parsclad.ir
+  port: 56473
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: meliproxyy-780
+  type: vless
+  server: sparkir.parsclad.ir
+  port: 2817
+  uuid: 01f629d3-b3ff-432b-a1d4-eaeaeb64bae1
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇩🇪DE_1_@proxy_kafee-790
+  type: vmess
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪DE_2_@proxy_kafee-791
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇺🇸US_3_@proxy_kafee-792
+  type: vmess
+  server: 38.107.226.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇦CA_4_@proxy_kafee-793
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 🇮🇪IE_5_@proxy_kafee-794
+  type: vmess
+  server: 149.34.243.244
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: '🇩🇪 Telegram : @proxy_kafee-795'
   type: vmess
   server: mvnplusbot.safezone.cv
   port: 80
@@ -2726,7 +3018,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: '🇹🇷 Telegram : @proxy_kafee-754'
+- name: '🇹🇷 Telegram : @proxy_kafee-796'
   type: vmess
   server: shieldheart.safezone.cv
   port: 7070
@@ -2736,7 +3028,7 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
-- name: Telegram 🇬🇧@proxy_kafee-755
+- name: Telegram 🇬🇧@proxy_kafee-797
   type: vmess
   server: onyxvpn.cv
   port: 80
@@ -2746,155 +3038,265 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: true
+- name: 🇵🇹PT_11_@proxy_kafee-806
+  type: vmess
+  server: 185.222.203.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇪🇸ES_12_@proxy_kafee-807
+  type: vmess
+  server: 151.247.78.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪DE_13_@proxy_kafee-808
+  type: vmess
+  server: 83.245.45.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇫🇷FR_14_@proxy_kafee-809
+  type: vmess
+  server: 91.134.54.237
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+- name: 🇨🇦CA_15_@proxy_kafee-810
+  type: vmess
+  server: 23.162.200.198
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: 'Channel : @proxy_kafee-811'
+  type: vmess
+  server: 38.91.107.49
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: proxy_kafee-812
+  type: vless
+  server: 82.152.192.30
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: proxy_kafee-813
+  type: vless
+  server: gormesabzi.jafarghasemiturkk.ir
+  port: 8080
+  uuid: 30015d0e-c436-427f-81a7-cf00eb383586
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: proxy_kafee-814
+  type: vless
+  server: trn19.mobileemdad.top
+  port: 443
+  uuid: c1a633cd-c888-41af-9d0d-bec19d040fbc
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: proxy_kafee-815
+  type: vless
+  server: 194.45.47.7
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  udp: true
+  tls: false
+  skip-cert-verify: true
+- name: proxy_kafee-816
+  type: vless
+  server: img.tworiverssoftware.com
+  port: 3324
+  uuid: T%40ELEGRAM-ID-conf0088
+  udp: true
+  tls: false
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   proxies:
-  - 'ایالات متحده آمریکا 🇺🇸 | @GetXConfig | #17649-2'
+  - GetXConfig-1
   - GetXConfig-4
+  - GetXConfig-6
+  - 'آلمان 🇩🇪 | @GetXConfig | #17707-8'
   - GetXConfig-10
-  - GetXConfig-13
+  - GetXConfig-12
   - GetXConfig-15
   - GetXConfig-17
   - GetXConfig-19
-  - GetXConfig-20
-  - GetXConfig-22
-  - GetXConfig-24
-  - GetXConfig-26
-  - GetXConfig-28
-  - GetXConfig-30
-  - Farah_VPN-43
-  - Farah_VPN-44
-  - Farah_VPN-45
-  - Farah_VPN-46
-  - Farah_VPN-57
-  - Farah_VPN-58
-  - Farah_VPN-69
+  - GetXConfig-21
+  - GetXConfig-23
+  - GetXConfig-25
+  - GetXConfig-27
+  - 'آلمان 🇩🇪 | @GetXConfig | #17719-30'
+  - 'سوئد 🇸🇪 | @GetXConfig | #17720-32'
+  - 'آلمان 🇩🇪 | @GetXConfig | #17721-34'
+  - GetXConfig-36
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-37
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-38
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-39
+  - Farah_VPN-40
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-51
+  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-52
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-53
+  - 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-64
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-65
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-66
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-67
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-68
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-69
   - Farah_VPN-70
   - Farah_VPN-71
   - Farah_VPN-72
-  - 🇭🇰 Join+Telegram:@Farah_VPN 🇭🇰-83
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-84
-  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-85
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-96
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-97
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-98
-  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-99
-  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-100
-  - 🇵🇹 Join+Telegram:@Farah_VPN 🇵🇹-101
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-112
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-113
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-114
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-115
+  - 🇳🇱 Join+Telegram:@Farah_VPN 🇳🇱-81
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-82
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-83
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-84
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-85
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-86
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-87
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-88
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-89
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-90
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-101
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-102
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-103
+  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-104
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-105
+  - Farah_VPN-106
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-116
-  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-117
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-128
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-129
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-130
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-131
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-132
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-133
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-134
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-135
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-136
-  - Farah_VPN-137
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-147
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-148
-  - 🇹🇲 Join+Telegram:@Farah_VPN 🇹🇲-149
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-117
+  - Farah_VPN-118
+  - Farah_VPN-119
+  - 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-130
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-131
+  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-132
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-133
+  - Farah_VPN-134
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-145
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-146
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-147
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-148
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-149
   - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-150
-  - Farah_VPN-151
-  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-162
-  - 🇸🇬 Join+Telegram:@Farah_VPN 🇸🇬-163
-  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-164
-  - Farah_VPN-165
-  - 🇰🇷 Join+Telegram:@Farah_VPN 🇰🇷-175
-  - 🇹🇼 Join+Telegram:@Farah_VPN 🇹🇼-176
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-177
-  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-178
-  - 🇩🇪 Join+Telegram:@Farah_VPN 🇩🇪-179
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-180
-  - Farah_VPN-181
-  - Farah_VPN-182
-  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-193
-  - 🇯🇵 Join+Telegram:@Farah_VPN 🇯🇵-194
-  - 🇸🇰 Join+Telegram:@Farah_VPN 🇸🇰-195
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-196
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-197
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-198
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-199
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-200
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-201
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-202
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-213
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-214
-  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-215
-  - 🇳🇵 Join+Telegram:@Farah_VPN 🇳🇵-216
-  - 🇵🇱 Join+Telegram:@Farah_VPN 🇵🇱-217
-  - 🇵🇭 Join+Telegram:@Farah_VPN 🇵🇭-218
-  - 🇱🇻 Join+Telegram:@Farah_VPN 🇱🇻-219
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-151
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-162
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-163
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-164
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-165
+  - 🇦🇹 Join+Telegram:@Farah_VPN 🇦🇹-186
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-187
+  - 🇧🇪 Join+Telegram:@Farah_VPN 🇧🇪-188
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-189
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-190
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-191
+  - 🇫🇷 Join+Telegram:@Farah_VPN 🇫🇷-202
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-203
+  - Farah_VPN-204
+  - Farah_VPN-205
+  - Farah_VPN-206
+  - 🏳️ Join+Telegram:@Farah_VPN 🏳️-217
+  - 🇪🇸 Join+Telegram:@Farah_VPN 🇪🇸-218
+  - 🇪🇬 Join+Telegram:@Farah_VPN 🇪🇬-219
   - Farah_VPN-220
   - Farah_VPN-221
   - Farah_VPN-222
-  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-232
-  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-233
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-234
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-235
-  - 🇧🇬 Join+Telegram:@Farah_VPN 🇧🇬-236
+  - Farah_VPN-223
+  - 🇹🇯 Join+Telegram:@Farah_VPN 🇹🇯-234
+  - Farah_VPN-235
+  - Farah_VPN-236
   - Farah_VPN-237
-  - Farah_VPN-238
-  - Farah_VPN-239
-  - Farah_VPN-249
-  - Farah_VPN-250
-  - Farah_VPN-251
-  - Farah_VPN-252
-  - Farah_VPN-253
+  - 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-247
+  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-248
+  - 🇬🇧 Join+Telegram:@Farah_VPN 🇬🇧-249
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-250
+  - 🇮🇹 Join+Telegram:@Farah_VPN 🇮🇹-251
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-252
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-253
   - Farah_VPN-254
-  - Farah_VPN-264
-  - Farah_VPN-265
-  - Farah_VPN-296
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-307
-  - 🇨🇦 Join+Telegram:@Farah_VPN 🇨🇦-308
-  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-309
-  - Farah_VPN-310
-  - '@meliproxyy-321'
-  - '@meliproxyy-322'
-  - '@meliproxyy-323'
-  - meliproxyy-324
-  - meliproxyy-325
-  - meliproxyy-326
-  - meliproxyy-327
-  - meliproxyy-328
-  - meliproxyy-329
-  - meliproxyy-330
-  - meliproxyy-331
-  - meliproxyy-332
-  - meliproxyy-333
-  - meliproxyy-334
-  - meliproxyy-335
-  - meliproxyy-336
-  - meliproxyy-337
-  - meliproxyy-338
-  - '@meliproxyy-357'
-  - '@meliproxyy-358'
-  - '@meliproxyy-359'
-  - '@meliproxyy-360'
-  - '@meliproxyy-361'
-  - '@meliproxyy-362'
-  - '@meliproxyy-363'
-  - '@meliproxyy-364'
-  - meliproxyy-365
-  - meliproxyy-366
-  - meliproxyy-377
-  - meliproxyy-378
-  - meliproxyy-379
-  - meliproxyy-380
-  - meliproxyy-381
-  - meliproxyy-382
-  - '@meliproxyy-389'
-  - '@meliproxyy-390'
-  - '@meliproxyy-391'
-  - '@meliproxyy-392'
-  - '@meliproxyy-393'
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-265
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-266
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-267
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-268
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-269
+  - 🇹🇭 Join+Telegram:@Farah_VPN 🇹🇭-270
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-271
+  - 🇮🇪 Join+Telegram:@Farah_VPN 🇮🇪-272
+  - 🇱🇺 Join+Telegram:@Farah_VPN 🇱🇺-283
+  - 🇳🇴 Join+Telegram:@Farah_VPN 🇳🇴-284
+  - 🇨🇭 Join+Telegram:@Farah_VPN 🇨🇭-285
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-286
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-287
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-288
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-299
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-300
+  - 🇺🇸 Join+Telegram:@Farah_VPN 🇺🇸-301
+  - Farah_VPN-302
+  - Farah_VPN-303
+  - Farah_VPN-313
+  - Farah_VPN-324
+  - Farah_VPN-325
+  - Farah_VPN-326
+  - Farah_VPN-327
+  - '@meliproxyy-338'
+  - '@meliproxyy-339'
+  - '@meliproxyy-340'
+  - '@meliproxyy-341'
+  - '@meliproxyy-342'
+  - meliproxyy-343
+  - meliproxyy-344
+  - meliproxyy-345
+  - meliproxyy-346
+  - meliproxyy-347
+  - meliproxyy-348
+  - meliproxyy-349
+  - meliproxyy-350
+  - meliproxyy-351
+  - meliproxyy-352
+  - meliproxyy-369
+  - meliproxyy-370
+  - meliproxyy-371
+  - meliproxyy-372
+  - meliproxyy-373
+  - meliproxyy-374
+  - meliproxyy-375
+  - meliproxyy-376
+  - '@meliproxyy-385'
+  - '@meliproxyy-386'
+  - meliproxyy-387
+  - meliproxyy-388
+  - meliproxyy-389
+  - meliproxyy-390
+  - meliproxyy-391
+  - meliproxyy-392
+  - meliproxyy-393
   - meliproxyy-394
   - meliproxyy-395
   - meliproxyy-396
@@ -2902,17 +3304,19 @@ proxy-groups:
   - meliproxyy-398
   - meliproxyy-399
   - meliproxyy-400
-  - meliproxyy-401
-  - meliproxyy-416
-  - meliproxyy-417
+  - '@meliproxyy-417'
   - meliproxyy-418
   - meliproxyy-419
   - meliproxyy-420
-  - meliproxyy-421
-  - meliproxyy-422
-  - meliproxyy-423
+  - '@meliproxyy-425'
+  - '@meliproxyy-426'
+  - '@meliproxyy-427'
+  - '@meliproxyy-428'
+  - '@meliproxyy-429'
+  - '@meliproxyy-430'
+  - '@meliproxyy-431'
   - '@meliproxyy-432'
-  - '@meliproxyy-433'
+  - meliproxyy-433
   - meliproxyy-434
   - meliproxyy-435
   - meliproxyy-436
@@ -2923,21 +3327,14 @@ proxy-groups:
   - meliproxyy-441
   - meliproxyy-442
   - meliproxyy-443
-  - meliproxyy-444
-  - meliproxyy-445
-  - meliproxyy-446
-  - meliproxyy-447
+  - '@meliproxyy-463'
   - '@meliproxyy-464'
   - meliproxyy-465
   - meliproxyy-466
   - meliproxyy-467
-  - '@meliproxyy-472'
-  - '@meliproxyy-473'
-  - '@meliproxyy-474'
-  - '@meliproxyy-475'
-  - meliproxyy-476
-  - meliproxyy-477
-  - meliproxyy-478
+  - meliproxyy-468
+  - meliproxyy-469
+  - meliproxyy-470
   - meliproxyy-479
   - meliproxyy-480
   - meliproxyy-481
@@ -2946,29 +3343,30 @@ proxy-groups:
   - meliproxyy-484
   - meliproxyy-485
   - meliproxyy-486
-  - '@meliproxyy-502'
-  - '@meliproxyy-503'
+  - meliproxyy-487
+  - '@meliproxyy-497'
+  - '@meliproxyy-498'
+  - meliproxyy-499
+  - meliproxyy-500
+  - meliproxyy-501
+  - meliproxyy-502
+  - meliproxyy-503
   - meliproxyy-504
   - meliproxyy-505
   - meliproxyy-506
   - meliproxyy-507
   - meliproxyy-508
   - meliproxyy-509
-  - meliproxyy-518
-  - meliproxyy-519
-  - meliproxyy-520
-  - meliproxyy-521
-  - meliproxyy-522
-  - meliproxyy-523
-  - meliproxyy-524
-  - meliproxyy-525
+  - meliproxyy-510
   - meliproxyy-526
-  - '@meliproxyy-536'
-  - '@meliproxyy-537'
-  - meliproxyy-538
-  - meliproxyy-539
-  - meliproxyy-540
-  - meliproxyy-541
+  - meliproxyy-527
+  - meliproxyy-528
+  - meliproxyy-529
+  - meliproxyy-530
+  - meliproxyy-531
+  - meliproxyy-532
+  - '@meliproxyy-540'
+  - '@meliproxyy-541'
   - meliproxyy-542
   - meliproxyy-543
   - meliproxyy-544
@@ -2977,96 +3375,133 @@ proxy-groups:
   - meliproxyy-547
   - meliproxyy-548
   - meliproxyy-549
+  - meliproxyy-550
+  - meliproxyy-551
+  - meliproxyy-552
+  - meliproxyy-553
+  - meliproxyy-554
+  - meliproxyy-555
+  - meliproxyy-556
+  - meliproxyy-557
+  - meliproxyy-558
+  - meliproxyy-559
+  - meliproxyy-560
+  - meliproxyy-561
+  - meliproxyy-562
+  - meliproxyy-563
+  - meliproxyy-564
   - meliproxyy-565
   - meliproxyy-566
   - meliproxyy-567
   - meliproxyy-568
   - meliproxyy-569
   - meliproxyy-570
-  - meliproxyy-571
-  - '@meliproxyy-579'
-  - '@meliproxyy-580'
-  - meliproxyy-581
-  - meliproxyy-582
-  - meliproxyy-583
-  - meliproxyy-584
-  - meliproxyy-585
-  - meliproxyy-586
-  - meliproxyy-587
-  - meliproxyy-588
-  - meliproxyy-589
-  - meliproxyy-590
-  - meliproxyy-591
-  - meliproxyy-592
-  - meliproxyy-593
-  - meliproxyy-594
-  - meliproxyy-595
-  - meliproxyy-596
-  - meliproxyy-597
-  - meliproxyy-598
-  - meliproxyy-599
-  - meliproxyy-600
-  - meliproxyy-601
-  - meliproxyy-602
-  - meliproxyy-603
-  - meliproxyy-604
-  - meliproxyy-605
+  - '@meliproxyy-604'
+  - '@meliproxyy-605'
   - meliproxyy-606
   - meliproxyy-607
   - meliproxyy-608
   - meliproxyy-609
-  - '@meliproxyy-643'
-  - '@meliproxyy-644'
+  - '@meliproxyy-616'
+  - meliproxyy-617
+  - meliproxyy-618
+  - meliproxyy-619
+  - meliproxyy-620
+  - meliproxyy-621
+  - meliproxyy-622
+  - meliproxyy-623
+  - meliproxyy-624
+  - meliproxyy-625
+  - meliproxyy-626
+  - meliproxyy-627
+  - meliproxyy-628
+  - meliproxyy-629
+  - meliproxyy-630
+  - meliproxyy-631
+  - meliproxyy-632
+  - meliproxyy-633
+  - meliproxyy-634
+  - meliproxyy-635
+  - meliproxyy-636
+  - meliproxyy-637
+  - meliproxyy-638
+  - meliproxyy-639
+  - meliproxyy-640
+  - meliproxyy-641
+  - meliproxyy-642
+  - meliproxyy-643
+  - meliproxyy-644
   - meliproxyy-645
   - meliproxyy-646
   - meliproxyy-647
   - meliproxyy-648
-  - '@meliproxyy-655'
-  - meliproxyy-656
-  - meliproxyy-657
-  - meliproxyy-658
-  - meliproxyy-659
-  - meliproxyy-660
-  - meliproxyy-661
-  - meliproxyy-662
-  - meliproxyy-663
-  - meliproxyy-664
-  - meliproxyy-665
-  - meliproxyy-666
-  - meliproxyy-667
-  - meliproxyy-668
-  - meliproxyy-669
-  - meliproxyy-670
-  - meliproxyy-671
-  - meliproxyy-672
-  - meliproxyy-673
-  - meliproxyy-674
-  - meliproxyy-675
-  - meliproxyy-676
-  - meliproxyy-677
-  - meliproxyy-678
-  - meliproxyy-679
-  - meliproxyy-680
-  - meliproxyy-681
-  - meliproxyy-682
-  - meliproxyy-683
-  - meliproxyy-684
-  - meliproxyy-685
-  - meliproxyy-686
-  - meliproxyy-687
-  - meliproxyy-729
-  - meliproxyy-730
-  - meliproxyy-731
-  - meliproxyy-732
-  - meliproxyy-733
-  - 🇩🇪DE_11_@proxy_kafee-742
-  - 🇺🇸US_12_@proxy_kafee-743
-  - 🇵🇹PT_13_@proxy_kafee-744
-  - 🇳🇴NO_14_@proxy_kafee-745
-  - 🇧🇪BE_15_@proxy_kafee-746
-  - '🇩🇪 Telegram : @proxy_kafee-747'
-  - '🇹🇷 Telegram : @proxy_kafee-754'
-  - Telegram 🇬🇧@proxy_kafee-755
+  - meliproxyy-690
+  - meliproxyy-691
+  - meliproxyy-692
+  - meliproxyy-693
+  - meliproxyy-694
+  - meliproxyy-703
+  - meliproxyy-704
+  - meliproxyy-705
+  - meliproxyy-706
+  - meliproxyy-707
+  - meliproxyy-708
+  - meliproxyy-709
+  - meliproxyy-710
+  - meliproxyy-711
+  - meliproxyy-712
+  - meliproxyy-713
+  - meliproxyy-714
+  - meliproxyy-715
+  - meliproxyy-716
+  - meliproxyy-717
+  - meliproxyy-718
+  - meliproxyy-719
+  - meliproxyy-720
+  - meliproxyy-721
+  - meliproxyy-722
+  - meliproxyy-723
+  - meliproxyy-724
+  - meliproxyy-725
+  - '@meliproxyy-749'
+  - '@meliproxyy-750'
+  - '@meliproxyy-751'
+  - '@meliproxyy-752'
+  - meliproxyy-753
+  - meliproxyy-754
+  - meliproxyy-755
+  - meliproxyy-756
+  - meliproxyy-757
+  - meliproxyy-758
+  - meliproxyy-759
+  - meliproxyy-760
+  - meliproxyy-773
+  - meliproxyy-774
+  - meliproxyy-775
+  - meliproxyy-776
+  - meliproxyy-777
+  - meliproxyy-778
+  - meliproxyy-779
+  - meliproxyy-780
+  - 🇩🇪DE_1_@proxy_kafee-790
+  - 🇩🇪DE_2_@proxy_kafee-791
+  - 🇺🇸US_3_@proxy_kafee-792
+  - 🇨🇦CA_4_@proxy_kafee-793
+  - 🇮🇪IE_5_@proxy_kafee-794
+  - '🇩🇪 Telegram : @proxy_kafee-795'
+  - '🇹🇷 Telegram : @proxy_kafee-796'
+  - Telegram 🇬🇧@proxy_kafee-797
+  - 🇵🇹PT_11_@proxy_kafee-806
+  - 🇪🇸ES_12_@proxy_kafee-807
+  - 🇩🇪DE_13_@proxy_kafee-808
+  - 🇫🇷FR_14_@proxy_kafee-809
+  - 🇨🇦CA_15_@proxy_kafee-810
+  - 'Channel : @proxy_kafee-811'
+  - proxy_kafee-812
+  - proxy_kafee-813
+  - proxy_kafee-814
+  - proxy_kafee-815
+  - proxy_kafee-816
   url: http://www.gstatic.com/generate_204
   interval: 300
 rules:
